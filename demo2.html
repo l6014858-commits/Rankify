@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Rankify - Interactive Mock Test</title>
+    <link rel="stylesheet" href="demo.css">
+</head>
+<body>
+
+<div class="container">
+    <h1>🏆 Rankify</h1>
+
+    <div class="stats">
+        <div>⏱ Time: <span id="time">30</span>s</div>
+        <div>⭐ XP: <span id="xp">0</span></div>
+        <div>🔥 Streak: <span id="streak">0</span></div>
+    </div>
+
+    <div class="progress-bar">
+        <div class="progress" id="progress"></div>
+    </div>
+
+    <h3 id="question">Loading...</h3>
+    <div id="options"></div>
+
+    <h4 id="level">Level 1</h4>
+
+    <div class="leaderboard">
+        <h3>🏅 Leaderboard</h3>
+        <ul id="leaderboard"></ul>
+    </div>
+</div>
+
+<script src="demo.js"></script>
+</body>
+</html>
